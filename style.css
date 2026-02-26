@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav{
+    display: flex;
+    background-color: black;
+    justify-content: space-around;
+    color: red;
+}
+
+button{
+    height: 30px;
+    width: 80px;
+    margin: 10px;
+}
+.main-container{
+    display: flex;
+    justify-content: space-around;
+     #todo,#progress,#done{
+        border: 2px solid brown;
+        min-height: 400px;
+        width: 300px;
+        text-align: center;
+     }
+     margin-top: 20px;
+}
+
+.card{
+    margin: 10px 50px;
+    width: 200px;
+    height: 20px;
+    border: 1px solid green;
+    background-color: pink;
+    color: rgb(0, 0, 0);
+}
+
+.main-container h1{
+    background-color: tomato;
+    border: 1px solid black;
+    border-radius: 10px;
+    /* width: 70%; */
+    /* margin-top: 10px; */
+    align-items: center;
+    
+}
